@@ -2,7 +2,7 @@
 const RM={ // id:[ru,en]
  look:['Смотровая палуба','Top deck'],cap:['Каюта капитана','Captain\'s cabin'],mess:['Столовая экипажа','Crew kitchen'],radio:['Радио','Radio room'],bridge:['Капитанский мостик','Captain\'s bridge'],crew:['Каюты экипажа','Crew cabins'],uni:['Склад формы','Clothes room'],chart:['Комната карт','Map room'],
  sun:['Солнечная палуба','Sun deck'],cafe:['Кафе','Café'],buf:['Буфет','Buffet'],game:['Игровая','Game room'],kit:['Кухня','Kitchen'],rest:['Ресторан','Restaurant'],kids:['Детский клуб','Kids\' club'],lounge:['Концертный зал','Music hall'],
- prom:['Прогулочная палуба','Open deck'],shop:['Сувениры','Gift shop'],rec:['Ресепшен','Reception'],sec:['Служба охраны','Security'],lug:['Багажная комната','Bag room'],meet:['Зал для встреч','Meeting room'],aid:['Врач','Doctor'],read:['Читальный зал','Reading room'],
+ prom:['Прогулочная палуба','Open deck'],shop:['Сувениры','Gift shop'],rec:['Ресепшен','Reception'],sec:['Служба охраны','Security'],lug:['Багажная комната','Bag room'],meet:['Зал для встреч','Meeting room'],aid:['Врач','Doctor'],read:['Библиотека','Library'],
  laun:['Прачечная','Laundry'],suite:['Каюта Виктора','Victor\'s room'],eng:['Двигатели','Engine room'],tool:['Инструменты','Tool room'],pets:['Для питомцев','Pet room'],cars:['Автопалуба','Car deck'],ramp:['Рампа','Ramp']};
 const F={wood:['#a8713f','plank'],dark:['#7a4a2c','parquet'],tile:['#cfc9bd','tile'],red:['#7e2632','carpet'],blue:['#2c4a78','carpet'],teal:['#1f6668','carpet'],plum:['#4a2a60','carpet'],steel:['#8a939e','plate'],mint:['#a9c4b8','tile'],teak:['#b98a55','teak'],sand:['#b59a68','carpet'],asph:['#565b64','asph']};
 // wallpaper, wainscot colour per room
